@@ -1,0 +1,11 @@
+# 构建产物
+dist/
+bin/
+obj/
+*.exe
+*.zip
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
